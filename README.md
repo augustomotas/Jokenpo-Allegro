@@ -1,4 +1,4 @@
-# Jokenpô - Jogo de Pedra, Papel e Tesoura em C
+# Jokenpô - Jogo de Pedra, Papel e Tesoura em C    |    2023
 
 Este projeto é uma implementação do clássico jogo Jokenpô (Pedra, Papel e Tesoura) desenvolvido em linguagem C com o auxílio da biblioteca multimídia **Allegro 5**.
 
